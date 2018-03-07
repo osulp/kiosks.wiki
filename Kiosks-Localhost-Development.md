@@ -14,6 +14,9 @@ cp config/local_env.example.yml config/local_env.yml
 
 cp config/config.example.yml config/config.yml
 
+# set CAS_BASE_URL and CAS_VALIDATE_URL variables
+vim config/config.yml
+
 # run yarn instance (new terminal/tab)
 yarn run prod
 
