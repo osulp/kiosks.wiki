@@ -10,8 +10,10 @@ bundle exec rake db:migrate
 # install yarn modules 
 yarn install
 
+# create config file for environment variables
 cp config/local_env.example.yml config/local_env.yml
 
+# create config file for the application
 cp config/config.example.yml config/config.yml
 
 # set CAS_BASE_URL and CAS_VALIDATE_URL variables in config/config.yml
