@@ -12,7 +12,7 @@ yarn install
 
 cp config/local_env.example.yml config/local_env.yml
 
-cp config/config.example.yml config/config.example.yml
+cp config/config.example.yml config/config.yml
 
 # run yarn instance (new terminal/tab)
 yarn run prod
