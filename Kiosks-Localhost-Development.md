@@ -30,3 +30,11 @@ rails s
 
 Setup Admin Users:
 
+```
+1. log in with ONID
+2. start session via console:
+RAILS_ENV=development bundle exec rails c
+> u = User.find_by_username("onid_username")
+> u.admin = true
+> u.save
+```
