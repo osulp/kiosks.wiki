@@ -31,11 +31,13 @@ rails s
 Setup Admin Users:
 
 ```
-1. log in with ONID username
-2. start session via console (in a new tab or terminal):
+# 1. Login with ONID username
+# 2. Start session via console (in a new tab or terminal):
+
 RAILS_ENV=development bundle exec rails c
 > u = User.find_by_username("onid_username")
 > u.admin = true
 > u.save
-# exit with Ctrl+C
+
+# 3. Exit with Ctrl+C
 ```
