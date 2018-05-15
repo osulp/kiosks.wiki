@@ -1,4 +1,4 @@
 Welcome to the kiosks wiki!
 
-* Development environment
+* [Development Environment](https://github.com/osulp/kiosks/wiki/Kiosks-Localhost-Development)
 * Library Hours
