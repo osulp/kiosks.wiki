@@ -2,7 +2,7 @@
 
 ### No closing
 
-Set open time to expected open time and close time to `12:15am`
+Set open time to expected open time and close time to **`12:15am`**
 
 Example:
 
@@ -10,7 +10,7 @@ Example:
 
 ### Closes at
 
-Set open time to `12:15am` and close time to expected close time
+Set open time to **`12:15am`** and close time to expected close time
 
 Example:
 
@@ -18,7 +18,7 @@ Example:
 
 ### Open 24 Hours
 
-Set open and close time to 12:00 a.m.
+Set open and close time to **`12:00am`**
 
 Example:
 
@@ -27,7 +27,7 @@ Example:
 
 ### Closed
 
-Set open and close time to 1:00 a.m.
+Set open and close time to **`1:00am`**
 
 Example:
 
