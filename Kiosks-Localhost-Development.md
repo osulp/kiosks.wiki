@@ -7,6 +7,9 @@ bundle install
 # run db migrations (if any)
 bundle exec rake db:migrate
 
+# load default records
+bundle exec rake load_data
+
 # install yarn modules 
 yarn install
 
