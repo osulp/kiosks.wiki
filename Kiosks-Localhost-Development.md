@@ -18,6 +18,7 @@ cp config/local_env.example.yml config/local_env.yml
 
 # create config file for the application
 cp config/config.example.yml config/config.yml
+cp config/application_config.example.yml.erb config/application_config.yml.erb
 
 # set CAS_BASE_URL, CAS_VALIDATE_URL, KIOSKS_DRUPAL_USERNAME, KIOSKS_DRUPAL_PASSWORD, KIOSKS_DRUPAL_HOST, KIOSKS_ROOMRES_USERNAME, KIOSKS_ROOMRES_PASSWORD and KIOSKS_ROOMRES_HOST variables in config/config.yml
 vim config/config.yml
