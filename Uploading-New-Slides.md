@@ -1,4 +1,4 @@
-These are steps to take in order to upload a slide on a specific kioks. 
+These are steps to take in order to upload a slide on a specific kiosks. 
 
 # Create a collection you want this slide to belong to.
 
