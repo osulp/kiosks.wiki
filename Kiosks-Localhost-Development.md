@@ -68,3 +68,11 @@ docker-compose run web bash
 ```
 7. `bundle exec rake load_data`
 8. Update hosts file `vim /etc/hosts` to point to an appropriate host for CAS
+9. Become an admin user using the console:
+```
+docker-compose run web bash
+> bundle exec rails c
+> u = User.find_by_username("onidusername")
+> u.admin = true
+> u.save
+```
