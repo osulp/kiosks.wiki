@@ -52,7 +52,7 @@ RAILS_ENV=development bundle exec rails c
 ```
 git clone https://github.com/osulp/kiosks.git
 ```
-2. create config file for config and application
+2. create config file for local environment variables, config and application
 ```
 cp config/local_env.example.yml config/local_env.yml
 cp config/config.example.yml config/config.yml
