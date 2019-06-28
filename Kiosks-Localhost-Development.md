@@ -49,5 +49,13 @@ RAILS_ENV=development bundle exec rails c
 ## Docker Development:
 
 1. `git clone https://github.com/osulp/kiosks.git`
-2. `docker-compose build`
+2. create config file for environment variables
+`cp config/local_env.example.yml config/local_env.yml`
+
+3. create config file for the application
+```
+cp config/config.example.yml config/config.yml
+cp config/application_config.example.yml.erb config/application_config.yml.erb
+```
+3. `docker-compose build`
 3. `docker-compose up`
