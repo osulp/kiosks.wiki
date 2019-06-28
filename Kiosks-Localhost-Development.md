@@ -60,4 +60,5 @@ cp config/config.example.yml config/config.yml
 cp config/application_config.example.yml.erb config/application_config.yml.erb
 ```
 3. `docker-compose build`
-3. `docker-compose up`
+4. `docker-compose up`
+5. `bundle exec rake load_data`
