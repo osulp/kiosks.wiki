@@ -48,27 +48,34 @@ RAILS_ENV=development bundle exec rails c
 
 ## Docker Development:
 
-1. `git clone https://github.com/osulp/kiosks.git`
-2. create config file for environment variables
+1. Clone repo
+```
+git clone https://github.com/osulp/kiosks.git
+```
+2. create config file for config and application
 ```
 cp config/local_env.example.yml config/local_env.yml
-```
-
-3. create config file for the application
-```
 cp config/config.example.yml config/config.yml
 cp config/application_config.example.yml.erb config/application_config.yml.erb
 ```
-3. `docker-compose build`
-4. `docker-compose up`
-5. Re-install yarn to fix issues related to sass if any
+3. Build and start containers:
+```
+docker-compose build
+docker-compose up
+```
+4. Re-install yarn to fix issues related to sass or other modules during `docker-compose up` if any
 ```
 docker-compose run web bash
 > yarn install
 ```
-7. `bundle exec rake load_data`
-8. Update hosts file `vim /etc/hosts` to point to an appropriate host for CAS
+5. Load default data
+```
+bundle exec rake load_data
+```
+8. Update hosts file `vim /etc/hosts` to point `localhost` to an appropriate host for CAS
 9. Become an admin user using the console:
+- Sign in using ONID credentials at `/users/sign_in`
+- Run the console to update admin properties
 ```
 docker-compose run web bash
 > bundle exec rails c
