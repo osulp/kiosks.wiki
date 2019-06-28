@@ -67,3 +67,4 @@ docker-compose run web bash
 > yarn install
 ```
 7. `bundle exec rake load_data`
+8. Update hosts file `vim /etc/hosts` to point to an appropriate host for CAS
