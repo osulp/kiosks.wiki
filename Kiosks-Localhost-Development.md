@@ -61,4 +61,9 @@ cp config/application_config.example.yml.erb config/application_config.yml.erb
 ```
 3. `docker-compose build`
 4. `docker-compose up`
-5. `bundle exec rake load_data`
+5. Re-install yarn to fix issues related to sass if any
+```
+docker-compose run web bash
+> yarn install
+```
+7. `bundle exec rake load_data`
