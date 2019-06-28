@@ -45,3 +45,9 @@ RAILS_ENV=development bundle exec rails c
 
 # 3. Exit with Ctrl+C
 ```
+
+Docker Development:
+
+1. `git clone https://github.com/osulp/kiosks.git`
+2. `docker-compose build`
+3. `docker-compose up`
