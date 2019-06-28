@@ -70,7 +70,8 @@ docker-compose run web bash
 ```
 5. Load default data
 ```
-bundle exec rake load_data
+docker-compose run web bash
+> bundle exec rake load_data
 ```
 8. Update hosts file `vim /etc/hosts` to point `127.0.0.1` to an appropriate host for CAS
 9. Become an admin user using the console:
